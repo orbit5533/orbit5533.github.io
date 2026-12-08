@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费91版_免费91版资源导航与使用指南_免费91版官方资讯站</title>
+<meta name="description" content="免费91版官方网站，提供免费91版资源导航、使用指南、版本资讯与常见问题解答，帮助用户快速了解免费91版的各项功能与最新动态。">
+<meta name="keywords" content="免费91版,免费91版导航,免费91版指南,免费91版资讯">
+<meta name="theme-color" content="#1d4e89">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费91版",
+  "url": "https://www.example.com/",
+  "description": "免费91版官方网站，提供免费91版资源导航与使用指南。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费91版",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-light:#2f6db3;
+  --brand-dark:#123a68;
+  --accent:#e8a33d;
+  --accent-dark:#c8821c;
+  --ink:#1b2530;
+  --ink-soft:#4a5a6a;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --bg-alt:#e9f0f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,48,80,.10);
+  --shadow-hover:0 14px 34px rgba(20,48,80,.18);
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+ul{list-style:none}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.section{padding:72px 0}
+.section-alt{background:var(--bg-alt)}
+.section-head{max-width:760px;margin:0 auto 44px;text-align:center}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brand-dark);letter-spacing:.5px;margin-bottom:12px;line-height:1.35}
+.section-head p{color:var(--ink-soft);font-size:1rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent-dark);font-weight:700;margin-bottom:10px;text-transform:uppercase}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 100%);color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;box-shadow:0 4px 12px rgba(29,78,137,.32)}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{padding:8px 12px;border-radius:8px;color:var(--ink-soft);font-size:.94rem;font-weight:500;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-alt);color:var(--brand-dark)}
+.nav a.active{color:var(--brand-dark);background:var(--bg-alt);font-weight:700}
+.header-cta{display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:600;transition:background .2s,transform .2s;white-space:nowrap}
+.header-cta:hover{background:var(--brand-light);color:#fff;transform:translateY(-1px)}
+.nav-toggle{display:none;background:var(--bg-alt);border:1px solid var(--line);border-radius:9px;width:42px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#123a68 0%,#1d4e89 52%,#2f6db3 100%);color:#fff;padding:84px 0 90px}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(232,163,61,.30),transparent 68%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.22;letter-spacing:1px;margin-bottom:18px;font-weight:800}
+.hero h1 .hl{color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:rgba(255,255,255,.88);max-width:560px;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.96rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn-primary{background:var(--accent);color:#3a2600}
+.btn-primary:hover{background:#f5b455;color:#3a2600;transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,163,61,.4)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:34px}
+.hero-stats .stat b{display:block;font-size:1.55rem;color:var(--accent);line-height:1.2}
+.hero-stats .stat span{font-size:.84rem;color:rgba(255,255,255,.78)}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:26px;backdrop-filter:blur(6px);box-shadow:0 18px 40px rgba(7,25,50,.28)}
+.hero-card h3{font-size:1.05rem;margin-bottom:16px;color:#fff;display:flex;align-items:center;gap:8px}
+.hero-card h3::before{content:"";width:6px;height:18px;border-radius:3px;background:var(--accent)}
+.hero-card li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.20);font-size:.9rem;color:rgba(255,255,255,.86)}
+.hero-card li:last-child{border-bottom:none}
+.hero-card li b{color:var(--accent);font-weight:700;white-space:nowrap}
+
+/* Feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd0e6}
+.card .icon{width:50px;height:50px;border-radius:13px;display:grid;place-items:center;background:var(--bg-alt);color:var(--brand);font-size:1.35rem;font-weight:800;margin-bottom:16px}
+.card h3{font-size:1.12rem;color:var(--brand-dark);margin-bottom:10px}
+.card p{color:var(--ink-soft);font-size:.94rem}
+.card .meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-block;font-size:.76rem;padding:3px 10px;border-radius:999px;background:var(--bg-alt);color:var(--brand-dark);font-weight:600}
+
+/* Search & filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:32px}
+.search-box{display:flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px;flex:1 1 300px;max-width:460px;box-shadow:var(--shadow)}
+.search-box input{border:none;background:transparent;flex:1;font-size:.95rem;color:var(--ink);padding:8px 0;min-width:0}
+.search-box input:focus{outline:none}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:9px 20px;font-weight:600;font-size:.88rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-light)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:1px solid var(--line);background:var(--white);color:var(--ink-soft);border-radius:999px;padding:7px 16px;font-size:.86rem;cursor:pointer;font-weight:600;transition:all .2s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin-bottom:18px}
+.result-hint b{color:var(--brand-dark)}
+.filter-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.filter-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.filter-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.filter-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:8px}
+.filter-item p{font-size:.9rem;color:var(--ink-soft)}
+.filter-item .row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+.filter-item .row b{color:var(--accent-dark)}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Media / article */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.news-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.news-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.news-body .kicker{font-size:.76rem;color:var(--accent-dark);font-weight:700;letter-spacing:1px;margin-bottom:8px}
+.news-body h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:10px;line-height:1.5}
+.news-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.news-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+.like-btn{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:5px 12px;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#3a2600;font-weight:700}
+
+/* Guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+.step{background:var(--white);border-radius:var(--radius);padding:26px 22px;border:1px solid var(--line);position:relative;box-shadow:var(--shadow);transition:transform .2s}
+.step:hover{transform:translateY(-5px)}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);position:absolute;top:18px;right:20px;font-size:1.5rem;font-weight:800;color:var(--bg-alt);line-height:1}
+.step h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:8px;position:relative;z-index:1}
+.step p{font-size:.9rem;color:var(--ink-soft);position:relative;z-index:1}
+
+/* FAQ */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;background:transparent;border:none;padding:20px 24px;font-size:1rem;font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q .arrow{flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg-alt);display:grid;place-items:center;font-size:.8rem;color:var(--brand);transition:transform .3s,background .3s}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 24px 22px;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%);border-radius:20px;padding:48px 40px;color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:26px;box-shadow:0 18px 40px rgba(18,58,104,.30)}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:8px;color:#fff}
+.cta-band p{color:rgba(255,255,255,.85);font-size:.96rem;max-width:560px}
+
+/* Footer */
+.site-footer{background:#0f2c4d;color:rgba(255,255,255,.78);padding:56px 0 28px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:40px}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer p{font-size:.9rem;line-height:1.8}
+.site-footer a{color:rgba(255,255,255,.72);font-size:.9rem;display:inline-block;padding:4px 0;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.84rem;color:rgba(255,255,255,.55)}
+.footer-tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mini-btn{border:1px solid rgba(255,255,255,.28);background:transparent;color:rgba(255,255,255,.82);border-radius:999px;padding:7px 16px;font-size:.82rem;cursor:pointer;transition:all .2s}
+.mini-btn:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* Back to top */
+.to-top{position:fixed;right:20px;bottom:24px;z-index:120;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(18,58,104,.35);opacity:0;visibility:hidden;transform:translateY(12px);transition:all .3s}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-light)}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#0f2c4d;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .3s;z-index:200;max-width:90vw;text-align:center}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .grid-3,.filter-list,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .section{padding:60px 0}
+}
+@media (max-width:768px){
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:12px 20px 18px;gap:4px;box-shadow:0 14px 28px rgba(20,48,80,.14);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;font-size:1rem}
+  .nav-toggle{display:flex}
+  .header-cta{display:none}
+  .hero{padding:60px 0 66px}
+  .hero-stats{gap:22px}
+  .grid-3,.grid-2,.filter-list,.article-grid,.steps{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .section{padding:52px 0}
+  .cta-band{padding:34px 24px;text-align:left}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .site-footer{padding:44px 0 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="免费91版 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>免费91版</span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="active">核心特色</a>
+      <a href="#resource">资源导航</a>
+      <a href="#news">版本资讯</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a href="#resource" class="header-cta">立即浏览</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>免费91版<span class="hl">·</span>资源导航与使用指南</h1>
+        <p class="lead">免费91版是一个面向日常用户的资源导航与资讯站点，聚合分类条目、整理使用要点、追踪版本变化。无论你是初次接触，还是希望更高效地检索内容，都可以在这里找到清晰的入口与说明。</p>
+        <div class="hero-actions">
+          <a href="#resource" class="btn btn-primary">浏览资源导航</a>
+          <a href="#guide" class="btn btn-ghost">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>26</b><span>资源分类</span></div>
+          <div class="stat"><b>180+</b><span>整理条目</span></div>
+          <div class="stat"><b>每周</b><span>版本动态更新</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="免费91版本周动态">
+        <h3>本周动态速览</h3>
+        <ul>
+          <li><span>导航分类结构优化</span><b>已完成</b></li>
+          <li><span>检索字段新增标签筛选</span><b>已上线</b></li>
+          <li><span>使用指南补充移动端说明</span><b>已更新</b></li>
+          <li><span>常见问题新增 6 条解答</span><b>已发布</b></li>
+          <li><span>版本资讯栏目排版调整</span><b>进行中</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Features</span>
+        <h2>免费91版的四项核心特色</h2>
+        <p>围绕“好找、好懂、好用、好跟进”组织内容，让免费91版不只是一个入口，更是一套可持续的检索与学习路径。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">索</div>
+          <h3>分类清晰，快速定位</h3>
+          <p>免费91版将资源按用途、场景与更新频率划分为多个层级，配合标签体系，帮助你在几十秒内定位到目标条目，减少无效翻找。</p>
+          <div class="meta"><span class="tag">多级分类</span><span class="tag">标签体系</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">简</div>
+          <h3>说明通俗，降低门槛</h3>
+          <p>每个条目都配有简短说明与适用场景，免费91版坚持用日常语言解释功能差异，让初次使用的用户也能读懂关键信息。</p>
+          <div class="meta"><span class="tag">场景说明</span><span class="tag">新手友好</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">滤</div>
+          <h3>搜索筛选，结果即时</h3>
+          <p>输入关键词即可在页面内即时过滤条目，结合分类标签快速缩小范围，免费91版让检索反馈发生在每一次输入之后。</p>
+          <div class="meta"><span class="tag">即时过滤</span><span class="tag">标签联动</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">更</div>
+          <h3>动态跟进，版本透明</h3>
+          <p>免费91版持续记录版本变化与调整说明，把“改了什么、影响什么”写清楚，方便老用户快速对齐最新状态。</p>
+          <div class="meta"><span class="tag">版本日志</span><span class="tag">更新说明</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">读</div>
+          <h3>内容扎实，便于参考</h3>
+          <p>资讯与指南类内容按主题组织，强调可读性与可检索性，免费91版希望每篇内容都能被直接用于判断与决策。</p>
+          <div class="meta"><span class="tag">主题聚合</span><span class="tag">实用导向</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">适</div>
+          <h3>多端适配，随时可用</h3>
+          <p>页面采用响应式布局，手机、平板与桌面端都能获得一致的浏览体验，免费91版在移动端同样保持清晰的信息层级。</p>
+          <div class="meta"><span class="tag">响应式</span><span class="tag">移动优先</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resource filter -->
+  <section class="section section-alt" id="resource">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Resource Directory</span>
+        <h2>免费91版资源导航</h2>
+        <p>按关键词或分类标签筛选条目，结果会在下方即时更新。当前展示的是免费91版整理的部分常用分类。</p>
+      </div>
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索资源条目">
+          <input type="search" id="searchInput" placeholder="输入关键词，如 文档、效率、工具…" aria-label="搜索关键词">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" aria-label="分类标签筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="工具" type="button">工具</button>
+          <button class="chip" data-cat="文档" type="button">文档</button>
+          <button class="chip" data-cat="学习" type="button">学习</button>
+          <button class="chip" data-cat="效率" type="button">效率</button>
+          <button class="chip" data-cat="生活" type="button">生活</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 <b>12</b> 条结果，当前显示全部条目。</p>
+      <div class="filter-list" id="filterList">
+        <article class="filter-item" data-cat="工具" data-key="免费91版 工具箱 合集 常用">
+          <h3>免费91版工具箱合集</h3>
+          <p>汇总日常高频使用的小工具类别，按用途分组展示，适合需要快速找到入口的用户。</p>
+          <div class="row"><span>分类：工具</span><b>常用推荐</b></div>
+        </article>
+        <article class="filter-item" data-cat="文档" data-key="免费91版 文档 模板 规范">
+          <h3>文档模板与规范</h3>
+          <p>整理常见文档模板与写作规范说明，帮助团队统一格式，减少重复沟通成本。</p>
+          <div class="row"><span>分类：文档</span><b>团队常用</b></div>
+        </article>
+        <article class="filter-item" data-cat="学习" data-key="免费91版 学习 路径 入门">
+          <h3>入门学习路径</h3>
+          <p>从零开始的学习路线梳理，按阶段给出建议内容与练习方向，适合循序渐进。</p>
+          <div class="row"><span>分类：学习</span><b>新手友好</b></div>
+        </article>
+        <article class="filter-item" data-cat="效率" data-key="免费91版 效率 方法 清单">
+          <h3>效率方法清单</h3>
+          <p>收录可落地的效率方法与实践清单，强调执行步骤，避免空泛的方法论堆砌。</p>
+          <div class="row"><span>分类：效率</span><b>高关注</b></div>
+        </article>
+        <article class="filter-item" data-cat="生活" data-key="免费91版 生活 服务 指南">
+          <h3>生活服务指南</h3>
+          <p>面向日常生活场景的服务类信息整理，包含常见办理流程与注意事项提示。</p>
+          <div class="row"><span>分类：生活</span><b>实用</b></div>
+        </article>
+        <article class="filter-item" data-cat="工具" data-key="免费91版 检索 技巧 工具">
+          <h3>检索技巧与工具</h3>
+          <p>讲解关键词组合、筛选条件与结果判断方法，让检索从碰运气变成可复用的技能。</p>
+          <div class="row"><span>分类：工具</span><b>进阶内容</b></div>
+        </article>
+        <article class="filter-item" data-cat="文档" data-key="免费91版 素材 归档 索引">
+          <h3>素材归档与索引</h3>
+          <p>介绍素材分类、命名与索引的常见做法，方便日后快速回溯与复用。</p>
+          <div class="row"><span>分类：文档</span><b>整理向</b></div>
+        </article>
+        <article class="filter-item" data-cat="学习" data-key="免费91版 专题 阅读 书单">
+          <h3>专题阅读书单</h3>
+          <p>按兴趣主题整理阅读清单，每本附一句简短定位，方便选择从哪一本开始。</p>
+          <div class="row"><span>分类：学习</span><b>编辑推荐</b></div>
+        </article>
+        <article class="filter-item" data-cat="效率" data-key="免费91版 时间 管理 计划">
+          <h3>时间管理计划表</h3>
+          <p>提供周计划与日计划的填写思路，帮助把目标拆解到可执行的时间块中。</p>
+          <div class="row"><span>分类：效率</span><b>可下载</b></div>
+        </article>
+        <article class="filter-item" data-cat="生活" data-key="免费91版 出行 清单 提醒">
+          <h3>出行准备清单</h3>
+          <p>把出行前的证件、设备与应急物品整理成勾选清单，减少临时遗漏。</p>
+          <div class="row"><span>分类：生活</span><b>季节更新</b></div>
+        </article>
+        <article class="filter-item" data-cat="工具" data-key="免费91版 数据 对比 选择">
+          <h3>数据对比与选择</h3>
+          <p>提供对比维度的设计思路，帮助在同类型条目之间做出更理性的选择。</p>
+          <div class="row"><span>分类：工具</span><b>决策辅助</b></div>
+        </article>
+        <article class="filter-item" data-cat="文档" data-key="免费91版 写作 结构 表达">
+          <h3>写作结构与表达</h3>
+          <p>从结构、语气与信息密度三个角度拆解写作问题，附常见修改示例。</p>
+          <div class="row"><span>分类：文档</span><b>常读常新</b></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Version News</span>
+        <h2>免费91版版本资讯与动态</h2>
+        <p>围绕条目调整、检索体验与内容结构，记录免费91版一段时间内的变化与观察。</p>
+      </div>
+      <div class="article-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="免费91版团队协作整理资源条目的工作场景" loading="lazy">
+          <div class="news-body">
+            <span class="kicker">导航更新</span>
+            <h3>免费91版分类结构完成一次重整</h3>
+            <p>本次调整把原先交叉重复的分类合并，新增场景标签，检索路径更短。老用户可在指南页查看新旧分类对照说明。</p>
+            <div class="news-foot">
+              <span>2026-11-28</span>
+              <button class="like-btn" data-count="42" type="button" aria-pressed="false">👍 <span>42</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="免费91版检索体验优化相关的代码界面" loading="lazy">
+          <div class="news-body">
+            <span class="kicker">体验优化</span>
+            <h3>页面内搜索支持标签联动过滤</h3>
+            <p>在免费91版资源导航中输入关键词后，可再点击分类标签叠加筛选，结果会即时收缩，适合条目较多时的精确定位。</p>
+            <div class="news-foot">
+              <span>2026-11-21</span>
+              <button class="like-btn" data-count="36" type="button" aria-pressed="false">👍 <span>36</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="免费91版使用指南补充移动端说明的文档场景" loading="lazy">
+          <div class="news-body">
+            <span class="kicker">指南补充</span>
+            <h3>使用指南新增移动端操作说明</h3>
+            <p>针对小屏浏览习惯，免费91版补充了折叠导航、筛选与返回顶部的操作说明，并给出常见误操作的规避建议。</p>
+            <div class="news-foot">
+              <span>2026-11-14</span>
+              <button class="like-btn" data-count="28" type="button" aria-pressed="false">👍 <span>28</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Getting Started</span>
+        <h2>免费91版使用指南：四步上手</h2>
+        <p>不必通读全部内容，按下面四步即可完成从进入到定位目标的过程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确需求</h3>
+          <p>先想清楚要找的是工具入口、文档模板还是学习方法，需求越具体，后续筛选越省时间。</p>
+        </div>
+        <div class="step">
+          <h3>选择分类</h3>
+          <p>在资源导航中先点一个大类标签，把范围从全部条目收缩到相关领域，减少干扰信息。</p>
+        </div>
+        <div class="step">
+          <h3>输入关键词</h3>
+          <p>用两到三个关键词描述目标，免费91版会在输入时即时匹配条目标题与说明内容。</p>
+        </div>
+        <div class="step">
+          <h3>核对说明</h3>
+          <p>打开条目后先读适用场景与注意事项，确认与自身需求一致，再决定是否深入使用。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:38px">
+        <article class="card">
+          <h3>检索小技巧</h3>
+          <p>关键词之间用空格分隔，优先使用名词而非完整句子；若结果过多，再叠加分类标签；若结果为空，尝试替换同义词或缩短关键词。</p>
+        </article>
+        <article class="card">
+          <h3>内容使用建议</h3>
+          <p>指南类内容建议配合实际任务同步阅读，边看边做更易吸收；资讯类内容适合定期回看，以便及时了解免费91版的调整方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于免费91版的常见问题</h2>
+        <p>整理用户询问较多的六个问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费91版主要提供哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>免费91版以资源导航、使用指南与版本资讯为主，帮助用户快速定位条目、理解用法并跟进变化。页面内容按分类与标签组织，支持关键词即时过滤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费91版需要注册才能浏览吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>浏览导航与指南内容无需额外步骤，打开页面即可查看。站内搜索与筛选均在前端完成，不会打断浏览过程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索结果为空怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以先清空分类标签，回到全部条目再试；也可以换用更短的关键词，或使用同义表达。若仍然没有结果，可返回分类浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">版本资讯多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>免费91版的版本资讯按实际调整节奏发布，通常集中在条目结构、检索体验与指南补充三类内容，重要变化会同步在首页动态中提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端和电脑端内容一致吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>内容保持一致，差异主要在布局。移动端采用折叠导航与单列卡片，方便单手操作；电脑端则展示更多并列信息，便于横向对比。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈内容问题？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可在页面底部使用“复制页面链接”后通过常用渠道反馈，也可参考使用指南中的说明整理问题描述。我们更建议附上具体条目名称与页面位置，便于核对。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>从免费91版资源导航开始</h2>
+          <p>选择一个分类，或直接输入关键词，用最短路径找到你需要的内容。指南与资讯会持续补充，建议收藏本页方便回访。</p>
+        </div>
+        <a href="#resource" class="btn btn-primary">前往资源导航</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>免费91版</h4>
+        <p>免费91版是面向日常用户的资源导航与资讯站点，强调分类清晰、说明通俗、检索即时与版本透明，帮助用户更高效地找到并理解所需内容。</p>
+        <div class="footer-tools">
+          <button class="mini-btn" id="copyLink" type="button">复制页面链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#resource">资源导航</a></li>
+          <li><a href="#news">版本资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门分类</h4>
+        <ul>
+          <li><a href="#resource">工具合集</a></li>
+          <li><a href="#resource">文档模板</a></li>
+          <li><a href="#resource">学习路径</a></li>
+          <li><a href="#resource">效率方法</a></li>
+          <li><a href="#resource">生活指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <p>站内资讯与指南内容按主题整理，版本信息以页面发布为准。部分分类条目会随实际调整进行合并或更名，请以最新页面展示为参考。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费91版 · 保留所有权利</span>
+      <span>关键词导航 · 使用指南 · 版本资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 资源筛选与搜索 */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.filter-item'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultHint = document.getElementById('resultHint');
+  var filterList = document.getElementById('filterList');
+  var currentCat = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var key = (item.getAttribute('data-key') || '') + ' ' + item.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var keyOk = q === '' || key.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && keyOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+
+    if(visible === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '没有匹配的条目，试试更换关键词或清空分类标签。';
+        filterList.appendChild(emptyEl);
+      }
+      emptyEl.style.display = '';
+    } else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+
+    var catName = currentCat === 'all' ? '全部条目' : ('“' + currentCat + '”分类');
+    resultHint.innerHTML = '共 <b>' + visible + '</b> 条结果，当前显示' + catName + (q ? '，关键词：' + escapeHtml(searchInput.value.trim()) : '') + '。';
+  }
+
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? (base + 1) : base;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给需要的朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：推荐使用浏览器自带分享功能发送本页链接');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['features','resource','news','guide','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(link){
+      var id = link.getAttribute('href').replace('#','');
+      if(current && current.id === id){
+        link.classList.add('active');
+      } else {
+        link.classList.remove('active');
+      }
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
